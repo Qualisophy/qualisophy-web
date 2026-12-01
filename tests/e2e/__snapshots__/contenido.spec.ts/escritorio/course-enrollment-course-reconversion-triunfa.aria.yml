@@ -114,11 +114,7 @@
   - img "Triunfa en tu reconversión laboral"
   - heading "Triunfa en tu reconversión laboral" [level=3]
   - paragraph: Prepara tu CV, LinkedIn, portfolio y entrevistas para conseguir tu primer puesto en QA, con mentoría 1 a 1.
-  - text: "/Inicio: \\d+ de enero de \\d+ Duración: Clase online intensiva \\(3 h\\), mentoría 1 a 1 \\(1 h\\) y simulacro de entrevista \\(1 h\\) Modalidad: Online en vivo/"
+  - text: "/Inicio: \\d+ de enero de \\d+ Duración: 5 horas Modalidad: Online en vivo/"
   - paragraph: Precio
-  - paragraph:
-    - text: Antes
-    - deletion: /\d+ €/
-    - text: /, ahora \d+ €/
-  - paragraph: Oferta exclusiva por tiempo limitado
-  - paragraph: "/Precio para antiguos alumnos: \\d+ € \\(\\d+ % extra\\)/"
+  - paragraph: /\d+ €/
+  - paragraph: "/Precio para antiguos alumnos: \\d+ €/"

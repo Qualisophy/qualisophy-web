@@ -116,7 +116,8 @@ const cursos = defineCollection({
           .optional(),
         /** Si no se indica, se muestra "25% de descuento extra para antiguos alumnos" */
         antiguosAlumnos: textoNoVacio.optional(),
-        garantia: textoNoVacio.optional(),
+        /** Texto destacado bajo el precio, con enlace a las condiciones en las FAQ (p. ej. un regalo por conseguir contrato) */
+        destacado: textoNoVacio.optional(),
         /** Precio rebajado por tiempo limitado: el precio normal se muestra tachado junto a este */
         oferta: z
           .object({
