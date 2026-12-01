@@ -72,8 +72,15 @@ Pautas para preparar tus próximas entrevistas reales.
 work
 Salidas Profesionales
 
-Al terminar tendrás tu candidatura preparada (CV, LinkedIn y portfolio) para optar a los puestos de entrada al sector de la calidad del software: QA Tester o Tester manual, que diseña y ejecuta pruebas para detectar errores antes de que el software llegue a los usuarios; QA Junior, que se incorpora a un equipo de calidad y participa en la planificación de las pruebas; Tester funcional, que comprueba que una aplicación hace lo que se espera de ella; y Tester de aceptación (UAT), que valida el producto desde el punto de vista del negocio y del usuario final. Son perfiles que buscan consultoras tecnológicas, empresas de desarrollo de software y departamentos de tecnología de sectores como banca, seguros, comercio electrónico, telecomunicaciones o administración pública. Tu experiencia anterior suma: conocer un sector (atención al cliente, administración, logística, sanidad…) es una ventaja para probar el software de ese sector. Y desde un primer puesto de QA puedes crecer hacia la automatización de pruebas, QA Analyst o QA Lead.
+Al terminar tendrás tu candidatura preparada (CV, LinkedIn y portfolio) para optar a los puestos de entrada al sector de la calidad del software:
 
+QA Tester o Tester manual: diseña y ejecuta pruebas para detectar errores antes de que el software llegue a los usuarios.
+QA Junior: se incorpora a un equipo de calidad y participa en la planificación de las pruebas.
+Tester funcional: comprueba que una aplicación hace lo que se espera de ella.
+Tester de aceptación (UAT): valida el producto desde el punto de vista del negocio y del usuario final.
+Dónde: consultoras tecnológicas, empresas de desarrollo de software y departamentos de tecnología de sectores como banca, seguros, comercio electrónico, telecomunicaciones o administración pública.
+Tu experiencia anterior suma: conocer un sector (atención al cliente, administración, logística, sanidad…) es una ventaja para probar el software de ese sector.
+Y después: desde un primer puesto de QA puedes crecer hacia la automatización de pruebas, QA Analyst o QA Lead.
 info
 Requisitos previos
 

@@ -1,8 +1,8 @@
-# Triunfa en tu reconversión laboral
+# Triunfa en tu Reconversión Laboral
 # URL: /cursos/reconversion-laboral/triunfa-en-tu-reconversion-laboral · Esquema: src/content.config.ts
 
 id: reconversion-triunfa
-nombre: Triunfa en tu reconversión laboral
+nombre: Triunfa en tu Reconversión Laboral
 categoria: reconversion-laboral
 slug: triunfa-en-tu-reconversion-laboral
 visible: true
@@ -12,7 +12,16 @@ resumen: Prepara tu CV, LinkedIn, portfolio y entrevistas para conseguir tu prim
 descripcion: "Cambiar de sector no es fácil: muchas personas que saben testear o que vienen de otra área se quedan atascadas en los procesos de selección. El problema no suele ser la falta de capacidad, sino un CV que no destaca, un perfil de LinkedIn invisible para los reclutadores, la falta de un portfolio que demuestre lo que sabes y entrevistas para las que nadie te ha preparado."
 descripcionSeo: "Curso online para dar el salto a QA: CV estratégico, LinkedIn, portfolio y entrevistas con mentoría 1 a 1. Empieza el 15 de enero de 2027."
 deQueTrata: "La formación tiene tres partes. Primero, una clase online intensiva de 3 horas en directo, en la que preparas tu CV, tu perfil de LinkedIn y tu portfolio de QA, y aprendes a afrontar las entrevistas. Después, una mentoría 1 a 1 en la que tu mentor revisa tu candidatura contigo. Y, por último, un simulacro de entrevista con feedback personalizado. La mentoría y el simulacro se hacen en la fecha y hora que acuerdes con tu mentor. Sales con tu candidatura lista para optar a tu primer puesto en QA."
-salidasProfesionales: "Al terminar tendrás tu candidatura preparada (CV, LinkedIn y portfolio) para optar a los puestos de entrada al sector de la calidad del software: QA Tester o Tester manual, que diseña y ejecuta pruebas para detectar errores antes de que el software llegue a los usuarios; QA Junior, que se incorpora a un equipo de calidad y participa en la planificación de las pruebas; Tester funcional, que comprueba que una aplicación hace lo que se espera de ella; y Tester de aceptación (UAT), que valida el producto desde el punto de vista del negocio y del usuario final. Son perfiles que buscan consultoras tecnológicas, empresas de desarrollo de software y departamentos de tecnología de sectores como banca, seguros, comercio electrónico, telecomunicaciones o administración pública. Tu experiencia anterior suma: conocer un sector (atención al cliente, administración, logística, sanidad…) es una ventaja para probar el software de ese sector. Y desde un primer puesto de QA puedes crecer hacia la automatización de pruebas, QA Analyst o QA Lead."
+salidasProfesionales:
+  intro: "Al terminar tendrás tu candidatura preparada (CV, LinkedIn y portfolio) para optar a los puestos de entrada al sector de la calidad del software:"
+  puntos:
+    - "QA Tester o Tester manual: diseña y ejecuta pruebas para detectar errores antes de que el software llegue a los usuarios."
+    - "QA Junior: se incorpora a un equipo de calidad y participa en la planificación de las pruebas."
+    - "Tester funcional: comprueba que una aplicación hace lo que se espera de ella."
+    - "Tester de aceptación (UAT): valida el producto desde el punto de vista del negocio y del usuario final."
+    - "Dónde: consultoras tecnológicas, empresas de desarrollo de software y departamentos de tecnología de sectores como banca, seguros, comercio electrónico, telecomunicaciones o administración pública."
+    - "Tu experiencia anterior suma: conocer un sector (atención al cliente, administración, logística, sanidad…) es una ventaja para probar el software de ese sector."
+    - "Y después: desde un primer puesto de QA puedes crecer hacia la automatización de pruebas, QA Analyst o QA Lead."
 requisitos: Dirigido a personas que ya saben testear y buscan su primer puesto en QA, y a quienes vienen de otra área y quieren dar el salto a la tecnología. No hace falta experiencia previa en programación.
 nivel: Principiante
 modalidad: Online

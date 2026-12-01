@@ -74,11 +74,13 @@ export const CourseModule = ({
         />
       </button>
 
+      {/* grid-rows 0fr → 1fr: se despliega a la altura real del contenido (max-h-96 cortaba los módulos largos) */}
       <div
-        className={`overflow-hidden transition-all duration-800 ease-in-out ${
-          isExpanded ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
+        className={`grid transition-all duration-800 ease-in-out ${
+          isExpanded ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
         }`}
       >
+        <div className="overflow-hidden min-h-0">
         <div className="px-4 pb-4 border-t border-gray-100">
           <p className="text-slate-700 mt-4 mb-3">{module.description}</p>
           <ul className="space-y-2 mb-2">
@@ -91,6 +93,7 @@ export const CourseModule = ({
               </li>
             ))}
           </ul>
+        </div>
         </div>
       </div>
     </div>
