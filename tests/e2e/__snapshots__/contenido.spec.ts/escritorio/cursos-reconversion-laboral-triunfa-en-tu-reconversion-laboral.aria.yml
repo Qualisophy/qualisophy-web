@@ -17,72 +17,60 @@
   - heading "Triunfa en tu reconversión laboral" [level=1]
   - text: "/Inicio: \\d+ de enero de \\d+ Modalidad: Online/"
   - heading "Detalles del Curso" [level=2]
-  - text: "/Inicio: \\d+ de enero de \\d+ Modalidad: Online Duración: Clase online intensiva \\(3 h\\), mentoría 1 a 1 \\(1 h\\) y simulacro de entrevista \\(1 h\\) Horario: \\d+:\\d+ - \\d+:\\d+ Coste: Antes/"
-  - deletion: /\d+ €/
-  - text: "/, ahora \\d+ € Garantía: Devolución del \\d+ % de la matrícula si firmas un contrato como QA Precio para antiguos alumnos: \\d+ € \\(\\d+ % extra\\) Oferta exclusiva por tiempo limitado/"
+  - text: "/Inicio: \\d+ de enero de \\d+ Modalidad: Online Duración: 5 horas Horario: Clase online: de \\d+:\\d+ a \\d+:\\d+ Mentoría y simulacro: el día y la hora que acuerdes con tu mentor Coste: \\d+ € Precio para antiguos alumnos: \\d+ €/"
+  - paragraph:
+    - text: /¿Consigues tu primer contrato en QA en los 6 meses siguientes\? Cuéntanoslo y te regalamos una tarjeta de \d+ € para celebrarlo\./
+    - link "Ver condiciones":
+      - /url: "#faq"
   - link "Inscríbete":
     - /url: /course-enrollment?course=reconversion-triunfa
     - button "Inscríbete"
   - heading "school ¿De qué trata esta formación?" [level=3]
   - paragraph: "Cambiar de sector no es fácil: muchas personas que saben testear o que vienen de otra área se quedan atascadas en los procesos de selección. El problema no suele ser la falta de capacidad, sino un CV que no destaca, un perfil de LinkedIn invisible para los reclutadores, la falta de un portfolio que demuestre lo que sabes y entrevistas para las que nadie te ha preparado."
-  - paragraph: "En esta formación trabajamos esos cuatro pilares (CV estratégico, LinkedIn SEO, Portfolio QA y Entrevistas) en tres fases: Estrategia, Optimización y Acción. Con una clase online intensiva, una mentoría 1 a 1 y un simulacro de entrevista, sales con tu candidatura lista para optar a tu primer puesto en QA."
-  - 'button "1 MÓDULO 1 Fase 1 · Estrategia: tu punto de partida"':
+  - paragraph: La formación tiene tres partes. Primero, una clase online intensiva de 3 horas en directo, en la que preparas tu CV, tu perfil de LinkedIn y tu portfolio de QA, y aprendes a afrontar las entrevistas. Después, una mentoría 1 a 1 en la que tu mentor revisa tu candidatura contigo. Y, por último, un simulacro de entrevista con feedback personalizado. La mentoría y el simulacro se hacen en la fecha y hora que acuerdes con tu mentor. Sales con tu candidatura lista para optar a tu primer puesto en QA.
+  - button "1 MÓDULO 1 Clase online intensiva (3 h)":
     - text: ""
     - heading "MÓDULO 1" [level=3]
-    - paragraph: "Fase 1 · Estrategia: tu punto de partida"
-  - paragraph: Definimos hacia dónde vas antes de tocar tu candidatura.
+    - paragraph: Clase online intensiva (3 h)
+  - paragraph: /Una clase en directo el \d+ de enero de \d+, de \d+:\d+ a \d+:\d+, en la que preparas todas las piezas de tu candidatura a un puesto de QA\./
   - list:
-    - listitem: Análisis de tu perfil y de tus competencias transferibles.
-    - listitem: Qué buscan las empresas al contratar perfiles QA.
-    - listitem: "Elección del puesto objetivo: QA Tester o QA Junior."
-    - listitem: Plan de acción personalizado para tu reconversión.
-  - 'button "2 MÓDULO 2 Fase 2 · Optimización: CV estratégico"':
+    - listitem: "Tu punto de partida: análisis de tu perfil y de las competencias de tu experiencia anterior que encajan en QA."
+    - listitem: "Qué buscan las empresas al contratar perfiles QA junior y qué puesto encaja contigo: QA Tester, QA Junior o Tester funcional."
+    - listitem: "CV estratégico: estructura para perfiles QA, cómo traducir tu experiencia previa a competencias de calidad y palabras clave para superar los filtros automáticos de selección (ATS)."
+    - listitem: "LinkedIn: titular, extracto, experiencia y aptitudes orientados a QA para que te encuentren los reclutadores."
+    - listitem: "Portfolio QA: qué incluir (casos de prueba, reportes de defectos, ejemplos prácticos) y cómo presentarlo en tu CV y en LinkedIn."
+    - listitem: "Entrevistas: las preguntas técnicas y de comportamiento más habituales en QA y cómo contar tu historia de reconversión."
+    - listitem: "Tu plan de acción: las tareas para dejar listos tu CV, tu LinkedIn y tu portfolio antes de la mentoría."
+  - button "2 MÓDULO 2 Mentoría 1 a 1 (1 h)":
     - text: ""
     - heading "MÓDULO 2" [level=3]
-    - paragraph: "Fase 2 · Optimización: CV estratégico"
-  - paragraph: Un CV que pone en valor tu experiencia previa.
+    - paragraph: Mentoría 1 a 1 (1 h)
+  - paragraph: Una sesión individual con tu mentor, en la fecha y hora que acordéis, para revisar tu candidatura y adaptarla a tu caso.
   - list:
-    - listitem: Estructura y enfoque de un CV para perfiles QA.
-    - listitem: Cómo traducir tu experiencia anterior a competencias de calidad.
-    - listitem: Palabras clave para superar los filtros de selección (ATS).
-    - listitem: Revisión de tu CV en la mentoría 1 a 1.
-  - 'button "3 MÓDULO 3 Fase 2 · Optimización: LinkedIn SEO"':
+    - listitem: Revisión de tu CV con correcciones concretas.
+    - listitem: Revisión de tu perfil de LinkedIn.
+    - listitem: Revisión de tu portfolio QA y propuestas para completarlo.
+    - listitem: Respuesta a tus dudas sobre tu caso y tu experiencia previa.
+    - listitem: "Tu estrategia de búsqueda: a qué ofertas y empresas apuntar y cómo presentar tus candidaturas."
+  - button "3 MÓDULO 3 Simulacro de entrevista (1 h)":
     - text: ""
     - heading "MÓDULO 3" [level=3]
-    - paragraph: "Fase 2 · Optimización: LinkedIn SEO"
-  - paragraph: Que los reclutadores te encuentren.
+    - paragraph: Simulacro de entrevista (1 h)
+  - paragraph: Una entrevista de práctica individual, en la fecha y hora que acordéis, que reproduce un proceso de selección para un puesto de QA.
   - list:
-    - listitem: Titular, extracto y experiencia orientados a QA.
-    - listitem: Palabras clave que buscan los reclutadores.
-    - listitem: Aptitudes, recomendaciones y actividad en la red.
-    - listitem: Revisión de tu perfil en la mentoría 1 a 1.
-  - 'button "4 MÓDULO 4 Fase 2 · Optimización: Portfolio QA"':
-    - text: ""
-    - heading "MÓDULO 4" [level=3]
-    - paragraph: "Fase 2 · Optimización: Portfolio QA"
-  - paragraph: Demuestra lo que sabes hacer con ejemplos reales.
-  - list:
-    - listitem: Qué incluir en un portfolio de QA.
-    - listitem: Casos de prueba, reportes de defectos y ejemplos prácticos.
-    - listitem: Cómo presentar tu portfolio en el CV y en LinkedIn.
-  - 'button "5 MÓDULO 5 Fase 3 · Acción: Entrevistas"':
-    - text: ""
-    - heading "MÓDULO 5" [level=3]
-    - paragraph: "Fase 3 · Acción: Entrevistas"
-  - paragraph: Llega preparado a los procesos de selección.
-  - list:
-    - listitem: Preguntas técnicas y de comportamiento más habituales en QA.
-    - listitem: Cómo contar tu historia de reconversión.
-    - listitem: Simulacro de entrevista de 1 h con feedback personalizado.
-    - listitem: Plan para lanzar tus candidaturas.
+    - listitem: Entrevista simulada con preguntas técnicas de QA y de comportamiento.
+    - listitem: Cómo defender tu experiencia previa y explicar tu reconversión.
+    - listitem: Presentación de tu portfolio como lo harías ante un reclutador.
+    - listitem: "Feedback personalizado al terminar: tus puntos fuertes y qué mejorar."
+    - listitem: Pautas para preparar tus próximas entrevistas reales.
   - heading "work Salidas Profesionales" [level=3]
-  - paragraph: La formación te prepara para optar a puestos de QA Tester o QA Junior con una candidatura sólida. Te damos herramientas y acompañamiento, pero no garantizamos un empleo.
+  - paragraph: "Al terminar tendrás tu candidatura preparada (CV, LinkedIn y portfolio) para optar a los puestos de entrada al sector de la calidad del software: QA Tester o Tester manual, que diseña y ejecuta pruebas para detectar errores antes de que el software llegue a los usuarios; QA Junior, que se incorpora a un equipo de calidad y participa en la planificación de las pruebas; Tester funcional, que comprueba que una aplicación hace lo que se espera de ella; y Tester de aceptación (UAT), que valida el producto desde el punto de vista del negocio y del usuario final. Son perfiles que buscan consultoras tecnológicas, empresas de desarrollo de software y departamentos de tecnología de sectores como banca, seguros, comercio electrónico, telecomunicaciones o administración pública. Tu experiencia anterior suma: conocer un sector (atención al cliente, administración, logística, sanidad…) es una ventaja para probar el software de ese sector. Y desde un primer puesto de QA puedes crecer hacia la automatización de pruebas, QA Analyst o QA Lead."
   - heading "info Requisitos previos" [level=3]
   - paragraph: Dirigido a personas que ya saben testear y buscan su primer puesto en QA, y a quienes vienen de otra área y quieren dar el salto a la tecnología. No hace falta experiencia previa en programación.
   - heading "help Preguntas frecuentes" [level=3]
   - group: ¿Cuánto cuesta?
   - group: ¿Cuándo empieza?
-  - group: ¿Qué garantía tiene?
+  - group: /¿Cómo consigo la tarjeta regalo de \d+ €\?/
   - group: ¿A quién va dirigido?
   - heading "Fran Guerrero" [level=3]
   - img "Fran Guerrero"

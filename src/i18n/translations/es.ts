@@ -140,6 +140,7 @@ export default {
   "course.faq.description":
     "Consulta nuestra sección de preguntas frecuentes para resolver tus inquietudes antes de inscribirte.",
   "course.faq.button": "Ver Preguntas Frecuentes",
+  "course.highlight.conditions": "Ver condiciones",
 
   // Common
   "common.loading": "Cargando...",

@@ -1,4 +1,4 @@
-import { Calendar, Clock, Globe } from "lucide-react";
+import { Calendar, Clock, Gift, Globe } from "lucide-react";
 import { Button } from "@/components/react/shared/Button";
 import { useTranslations } from "@/hooks/useTranslations";
 
@@ -13,8 +13,8 @@ export interface CourseDetails {
   oldStudentsDiscount?: string;
   /** Opcional: si se indica, la segunda tarjeta muestra la modalidad en vez del horario */
   modality?: string;
-  /** Opcional: fila "Garantía" en Detalles del Curso */
-  guarantee?: string;
+  /** Opcional: recuadro destacado bajo el precio, con enlace a las condiciones en las FAQ (#faq) */
+  highlight?: string;
   /** Opcional: línea destacada final (p. ej. "Oferta exclusiva por tiempo limitado") */
   offerText?: string;
 }
@@ -137,7 +137,8 @@ export const CourseInfo = ({
           </div>
           <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center">
             <span className="text-slate-600 text-sm font-medium">Horario:</span>
-            <span className="font-semibold text-slate-800 text-sm">
+            {/* whitespace-pre-line: los saltos de línea del YAML se muestran (p. ej. reconversión laboral) */}
+            <span className="font-semibold text-slate-800 text-sm whitespace-pre-line lg:text-right">
               {courseDetails.schedule}
             </span>
           </div>
@@ -158,16 +159,6 @@ export const CourseInfo = ({
               </span>
             )}
           </div>
-          {courseDetails.guarantee && (
-            <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-1 lg:gap-6">
-              <span className="text-slate-600 text-sm font-medium flex-shrink-0">
-                Garantía:
-              </span>
-              <span className="font-semibold text-slate-800 text-sm lg:text-right">
-                {courseDetails.guarantee}
-              </span>
-            </div>
-          )}
 
           {/* Ocultamos inscripción anticipada y descuento si está por definir */}
           {!isComingSoon && (
@@ -193,6 +184,21 @@ export const CourseInfo = ({
                 )}
               </div>
             </>
+          )}
+
+          {courseDetails.highlight && (
+            <div className="flex items-start gap-3 rounded-lg bg-primary/10 p-4 mt-2">
+              <Gift className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" aria-hidden="true" />
+              <p className="text-sm font-semibold text-secondary leading-relaxed">
+                {courseDetails.highlight}{" "}
+                <a
+                  href="#faq"
+                  className="underline font-bold rounded focus:outline-none focus:ring-2 focus:ring-primary"
+                >
+                  {t("course.highlight.conditions")}
+                </a>
+              </p>
+            </div>
           )}
         </div>
       </div>

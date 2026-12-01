@@ -144,7 +144,7 @@ export async function fichaCurso(curso: Curso) {
       oldStudentsDiscount: precio.antiguosAlumnos,
       modality: curso.modalidadEnFicha ? curso.modalidad : undefined,
       offerPrice: precio.oferta?.precio,
-      guarantee: precio.garantia,
+      highlight: precio.destacado,
       offerText: precio.oferta?.texto,
     },
   };

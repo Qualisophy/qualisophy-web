@@ -13,84 +13,66 @@ Inicio:
 Modalidad:
 Online
 Duración:
-Clase online intensiva (3 h), mentoría 1 a 1 (1 h) y simulacro de entrevista (1 h)
+5 horas
 Horario:
-18:00 - 21:00
+Clase online: de 18:00 a 21:00
+Mentoría y simulacro: el día y la hora que acuerdes con tu mentor
 Coste:
-Antes
-125 €
-, ahora
 100 €
-Garantía:
-Devolución del 100 % de la matrícula si firmas un contrato como QA
-Precio para antiguos alumnos: 80 € (20 % extra)
-Oferta exclusiva por tiempo limitado
+Precio para antiguos alumnos: 80 €
+
+¿Consigues tu primer contrato en QA en los 6 meses siguientes? Cuéntanoslo y te regalamos una tarjeta de 25 € para celebrarlo. Ver condiciones
+
 Inscríbete
 school
 ¿De qué trata esta formación?
 
 Cambiar de sector no es fácil: muchas personas que saben testear o que vienen de otra área se quedan atascadas en los procesos de selección. El problema no suele ser la falta de capacidad, sino un CV que no destaca, un perfil de LinkedIn invisible para los reclutadores, la falta de un portfolio que demuestre lo que sabes y entrevistas para las que nadie te ha preparado.
 
-En esta formación trabajamos esos cuatro pilares (CV estratégico, LinkedIn SEO, Portfolio QA y Entrevistas) en tres fases: Estrategia, Optimización y Acción. Con una clase online intensiva, una mentoría 1 a 1 y un simulacro de entrevista, sales con tu candidatura lista para optar a tu primer puesto en QA.
+La formación tiene tres partes. Primero, una clase online intensiva de 3 horas en directo, en la que preparas tu CV, tu perfil de LinkedIn y tu portfolio de QA, y aprendes a afrontar las entrevistas. Después, una mentoría 1 a 1 en la que tu mentor revisa tu candidatura contigo. Y, por último, un simulacro de entrevista con feedback personalizado. La mentoría y el simulacro se hacen en la fecha y hora que acuerdes con tu mentor. Sales con tu candidatura lista para optar a tu primer puesto en QA.
 
 1
 MÓDULO 1
 
-Fase 1 · Estrategia: tu punto de partida
+Clase online intensiva (3 h)
 
-Definimos hacia dónde vas antes de tocar tu candidatura.
+Una clase en directo el 15 de enero de 2027, de 18:00 a 21:00, en la que preparas todas las piezas de tu candidatura a un puesto de QA.
 
-Análisis de tu perfil y de tus competencias transferibles.
-Qué buscan las empresas al contratar perfiles QA.
-Elección del puesto objetivo: QA Tester o QA Junior.
-Plan de acción personalizado para tu reconversión.
+Tu punto de partida: análisis de tu perfil y de las competencias de tu experiencia anterior que encajan en QA.
+Qué buscan las empresas al contratar perfiles QA junior y qué puesto encaja contigo: QA Tester, QA Junior o Tester funcional.
+CV estratégico: estructura para perfiles QA, cómo traducir tu experiencia previa a competencias de calidad y palabras clave para superar los filtros automáticos de selección (ATS).
+LinkedIn: titular, extracto, experiencia y aptitudes orientados a QA para que te encuentren los reclutadores.
+Portfolio QA: qué incluir (casos de prueba, reportes de defectos, ejemplos prácticos) y cómo presentarlo en tu CV y en LinkedIn.
+Entrevistas: las preguntas técnicas y de comportamiento más habituales en QA y cómo contar tu historia de reconversión.
+Tu plan de acción: las tareas para dejar listos tu CV, tu LinkedIn y tu portfolio antes de la mentoría.
 2
 MÓDULO 2
 
-Fase 2 · Optimización: CV estratégico
+Mentoría 1 a 1 (1 h)
 
-Un CV que pone en valor tu experiencia previa.
+Una sesión individual con tu mentor, en la fecha y hora que acordéis, para revisar tu candidatura y adaptarla a tu caso.
 
-Estructura y enfoque de un CV para perfiles QA.
-Cómo traducir tu experiencia anterior a competencias de calidad.
-Palabras clave para superar los filtros de selección (ATS).
-Revisión de tu CV en la mentoría 1 a 1.
+Revisión de tu CV con correcciones concretas.
+Revisión de tu perfil de LinkedIn.
+Revisión de tu portfolio QA y propuestas para completarlo.
+Respuesta a tus dudas sobre tu caso y tu experiencia previa.
+Tu estrategia de búsqueda: a qué ofertas y empresas apuntar y cómo presentar tus candidaturas.
 3
 MÓDULO 3
 
-Fase 2 · Optimización: LinkedIn SEO
+Simulacro de entrevista (1 h)
 
-Que los reclutadores te encuentren.
+Una entrevista de práctica individual, en la fecha y hora que acordéis, que reproduce un proceso de selección para un puesto de QA.
 
-Titular, extracto y experiencia orientados a QA.
-Palabras clave que buscan los reclutadores.
-Aptitudes, recomendaciones y actividad en la red.
-Revisión de tu perfil en la mentoría 1 a 1.
-4
-MÓDULO 4
-
-Fase 2 · Optimización: Portfolio QA
-
-Demuestra lo que sabes hacer con ejemplos reales.
-
-Qué incluir en un portfolio de QA.
-Casos de prueba, reportes de defectos y ejemplos prácticos.
-Cómo presentar tu portfolio en el CV y en LinkedIn.
-5
-MÓDULO 5
-
-Fase 3 · Acción: Entrevistas
-
-Llega preparado a los procesos de selección.
-
-Preguntas técnicas y de comportamiento más habituales en QA.
-Cómo contar tu historia de reconversión.
-Simulacro de entrevista de 1 h con feedback personalizado.
-Plan para lanzar tus candidaturas.
+Entrevista simulada con preguntas técnicas de QA y de comportamiento.
+Cómo defender tu experiencia previa y explicar tu reconversión.
+Presentación de tu portfolio como lo harías ante un reclutador.
+Feedback personalizado al terminar: tus puntos fuertes y qué mejorar.
+Pautas para preparar tus próximas entrevistas reales.
 work
 Salidas Profesionales
 
-La formación te prepara para optar a puestos de QA Tester o QA Junior con una candidatura sólida. Te damos herramientas y acompañamiento, pero no garantizamos un empleo.
+Al terminar tendrás tu candidatura preparada (CV, LinkedIn y portfolio) para optar a los puestos de entrada al sector de la calidad del software: QA Tester o Tester manual, que diseña y ejecuta pruebas para detectar errores antes de que el software llegue a los usuarios; QA Junior, que se incorpora a un equipo de calidad y participa en la planificación de las pruebas; Tester funcional, que comprueba que una aplicación hace lo que se espera de ella; y Tester de aceptación (UAT), que valida el producto desde el punto de vista del negocio y del usuario final. Son perfiles que buscan consultoras tecnológicas, empresas de desarrollo de software y departamentos de tecnología de sectores como banca, seguros, comercio electrónico, telecomunicaciones o administración pública. Tu experiencia anterior suma: conocer un sector (atención al cliente, administración, logística, sanidad…) es una ventaja para probar el software de ese sector. Y desde un primer puesto de QA puedes crecer hacia la automatización de pruebas, QA Analyst o QA Lead.
 
 info
 Requisitos previos
@@ -101,7 +83,7 @@ help
 Preguntas frecuentes
 ¿Cuánto cuesta?
 ¿Cuándo empieza?
-¿Qué garantía tiene?
+¿Cómo consigo la tarjeta regalo de 25 €?
 ¿A quién va dirigido?
 Fran Guerrero
 Instructor Tech · Aseguramiento de Calidad
