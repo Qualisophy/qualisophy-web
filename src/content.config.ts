@@ -85,7 +85,16 @@ const cursos = defineCollection({
       /** Meta description. Si no se indica, se usa la descripción (o el resumen) recortada */
       descripcionSeo: textoNoVacio.optional(),
       deQueTrata: textoNoVacio.optional(),
-      salidasProfesionales: textoNoVacio.optional(),
+      /** Un párrafo, o una introducción opcional + una lista de puntos (se muestran con viñetas) */
+      salidasProfesionales: z
+        .union([
+          textoNoVacio,
+          z.object({
+            intro: textoNoVacio.optional(),
+            puntos: z.array(textoNoVacio).min(1),
+          }),
+        ])
+        .optional(),
       requisitos: textoNoVacio.optional(),
 
       // --- Tarjeta del catálogo ---
