@@ -22,11 +22,11 @@
   - textbox "Buscar curso..."
   - heading "Reconversión Laboral" [level=2]
   - text: Mostrando 1 curso
-  - link "Triunfa en tu reconversión laboral Reconversión Principiante Triunfa en tu reconversión laboral Prepara tu CV, LinkedIn, portfolio y entrevistas para conseguir tu primer puesto en QA, con mentoría 1 a 1. schedule 5 h wifi Online Ver arrow_forward_ios":
+  - link "Triunfa en tu Reconversión Laboral Reconversión Principiante Triunfa en tu Reconversión Laboral Prepara tu CV, LinkedIn, portfolio y entrevistas para conseguir tu primer puesto en QA, con mentoría 1 a 1. schedule 5 h wifi Online Ver arrow_forward_ios":
     - /url: /cursos/reconversion-laboral/triunfa-en-tu-reconversion-laboral
-    - img "Triunfa en tu reconversión laboral"
+    - img "Triunfa en tu Reconversión Laboral"
     - text: Reconversión Principiante
-    - heading "Triunfa en tu reconversión laboral" [level=3]
+    - heading "Triunfa en tu Reconversión Laboral" [level=3]
     - paragraph: Prepara tu CV, LinkedIn, portfolio y entrevistas para conseguir tu primer puesto en QA, con mentoría 1 a 1.
     - text: schedule 5 h wifi Online Ver arrow_forward_ios
   - heading "Novedades y Actualidad" [level=3]

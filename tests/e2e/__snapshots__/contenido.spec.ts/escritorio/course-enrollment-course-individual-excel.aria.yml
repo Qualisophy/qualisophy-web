@@ -90,7 +90,7 @@
   - text: Curso *
   - combobox "Curso *":
     - option "Selecciona un curso" [disabled]
-    - option "Triunfa en tu reconversión laboral" [selected]
+    - option "Triunfa en tu Reconversión Laboral" [selected]
     - 'option "Claude: IA para Desarrollo y QA"'
     - option "Calidad de Software (QA) y Testing"
     - option "API Testing con Postman"

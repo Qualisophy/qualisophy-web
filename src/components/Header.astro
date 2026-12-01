@@ -3,6 +3,7 @@ import { Image } from "astro:assets";
 import logoText from "@/assets/logo-q.png";
 import Menu from "@lucide/astro/icons/menu";
 import { LanguageSelector } from "@/components/react/shared/LanguageSelector";
+import { getCurso, urlCurso } from "@/lib/cursos";
 
 const currentPath = Astro.url.pathname;
 
@@ -21,7 +22,15 @@ const isProgramsGroup = isNeuro || isMigrant || isSocial || isRural;
 // Grupo Cursos
 const isReskilling = currentPath === "/reskilling";
 const isCorporate = currentPath.includes("/corporate-training");
-const isCoursesGroup = isReskilling || isCorporate;
+
+// Curso enlazado directamente en el menú "Reconversión Laboral" (nombre y URL salen de src/content)
+const cursoReconversion = await getCurso("reconversion-triunfa");
+const menuCursoReconversion = cursoReconversion?.visible
+  ? { nombre: cursoReconversion.nombre, url: urlCurso(cursoReconversion) }
+  : undefined;
+const isCursoReconversion = !!menuCursoReconversion && currentPath.startsWith(menuCursoReconversion.url);
+
+const isCoursesGroup = isReskilling || isCorporate || isCursoReconversion;
 
 // --- CLASES DROPDOWN ---
 const dropdownItemClass = "block w-full text-left px-6 py-3 text-sm border-l-4 border-transparent transition-all duration-200";
@@ -78,9 +87,12 @@ const navItemInactiveClass = "text-secondary hover:text-primary hover:bg-gray-50
             <span class="transform transition-transform duration-300 group-hover:rotate-180 text-[10px]">▼</span>
             </button>
          </div>
-        <div class="absolute top-full left-0 min-w-full w-max bg-white rounded-b-xl rounded-t-none shadow-xl border border-gray-100 border-t-0 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform translate-y-0 p-0 z-50 -mt-[1px] overflow-hidden">
+        <div class="absolute top-full left-0 w-full bg-white rounded-b-xl rounded-t-none shadow-xl border border-gray-100 border-t-0 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform translate-y-0 p-0 z-50 -mt-[1px] overflow-hidden">
           <div class="flex flex-col">
             <a href="/reskilling" class={`${dropdownItemClass} outline-none focus:outline-none ${isReskilling ? dropdownActiveItemClass : dropdownInactiveItemClass}`}>Nuestras Formaciones</a>
+            {menuCursoReconversion && (
+              <a href={menuCursoReconversion.url} class={`${dropdownItemClass} outline-none focus:outline-none ${isCursoReconversion ? dropdownActiveItemClass : dropdownInactiveItemClass}`}>{menuCursoReconversion.nombre}</a>
+            )}
             <a href="/corporate-training" class={`hidden ${dropdownItemClass} outline-none focus:outline-none ${isCorporate ? dropdownActiveItemClass : dropdownInactiveItemClass}`}>Formación Empresas</a>
           </div>
         </div>
@@ -132,6 +144,9 @@ const navItemInactiveClass = "text-secondary hover:text-primary hover:bg-gray-50
 
         <div class="pt-6 pb-2 px-4 text-xs font-bold text-gray-400 uppercase tracking-wider">Nuestras Formaciones</div>
         <a href="/reskilling" class={`block py-3 px-4 rounded-xl pl-6 border-l-2 hover:bg-gray-50 outline-none focus:outline-none ${isReskilling ? "text-primary font-bold bg-blue-50 border-primary" : "text-gray-600 hover:text-primary border-transparent hover:border-primary/20"}`}>Reconversión Laboral</a>
+        {menuCursoReconversion && (
+          <a href={menuCursoReconversion.url} class={`block py-3 px-4 rounded-xl pl-6 border-l-2 hover:bg-gray-50 outline-none focus:outline-none ${isCursoReconversion ? "text-primary font-bold bg-blue-50 border-primary" : "text-gray-600 hover:text-primary border-transparent hover:border-primary/20"}`}>{menuCursoReconversion.nombre}</a>
+        )}
         <a href="/corporate-training" class={`block hidden py-3 px-4 rounded-xl pl-6 border-l-2 hover:bg-gray-50 outline-none focus:outline-none ${isCorporate ? "text-primary font-bold bg-blue-50 border-primary" : "text-gray-600 hover:text-primary border-transparent hover:border-primary/20"}`}>Formación Empresas</a>
 
         <div class="my-4 border-t border-gray-100"></div>
