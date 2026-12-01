@@ -13,8 +13,8 @@
         - text: /
         - link "Reconversión Laboral":
           - /url: /cursos/reconversion-laboral
-      - listitem: / Triunfa en tu reconversión laboral
-  - heading "Triunfa en tu reconversión laboral" [level=1]
+      - listitem: / Triunfa en tu Reconversión Laboral
+  - heading "Triunfa en tu Reconversión Laboral" [level=1]
   - text: "/Inicio: \\d+ de enero de \\d+ Modalidad: Online/"
   - heading "Detalles del Curso" [level=2]
   - text: "/Inicio: \\d+ de enero de \\d+ Modalidad: Online Duración: 5 horas Horario: Clase online: de \\d+:\\d+ a \\d+:\\d+ Mentoría y simulacro: el día y la hora que acuerdes con tu mentor Coste: \\d+ € Precio para antiguos alumnos: \\d+ €/"

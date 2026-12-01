@@ -71,7 +71,7 @@ Zamora
 Zaragoza
 Curso *
 Selecciona un curso
-Triunfa en tu reconversión laboral
+Triunfa en tu Reconversión Laboral
 Claude: IA para Desarrollo y QA
 Calidad de Software (QA) y Testing
 API Testing con Postman

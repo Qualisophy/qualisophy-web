@@ -9,7 +9,7 @@
     - link "Reconversión Laboral":
       - /url: /cursos/reconversion-laboral
     - text: /
-    - link "Triunfa en tu reconversión laboral":
+    - link "Triunfa en tu Reconversión Laboral":
       - /url: /cursos/reconversion-laboral/triunfa-en-tu-reconversion-laboral
     - text: / Inscripción
   - heading "Inscripción al Curso" [level=1]
@@ -93,7 +93,7 @@
     - option "Valladolid"
     - option "Zamora"
     - option "Zaragoza"
-  - text: Curso * Triunfa en tu reconversión laboral Código de descuento (Opcional)
+  - text: Curso * Triunfa en tu Reconversión Laboral Código de descuento (Opcional)
   - textbox "Código de descuento (Opcional)":
     - /placeholder: Introduce el código de descuento si tienes uno
   - checkbox "He leído y acepto la Política de protección de datos de Qualisophy. *"
@@ -111,8 +111,8 @@
     - text: y de solicitar la tutela de la Agencia Española de Protección de Datos en
     - strong: www.aepd.es
     - text: .
-  - img "Triunfa en tu reconversión laboral"
-  - heading "Triunfa en tu reconversión laboral" [level=3]
+  - img "Triunfa en tu Reconversión Laboral"
+  - heading "Triunfa en tu Reconversión Laboral" [level=3]
   - paragraph: Prepara tu CV, LinkedIn, portfolio y entrevistas para conseguir tu primer puesto en QA, con mentoría 1 a 1.
   - text: "/Inicio: \\d+ de enero de \\d+ Duración: 5 horas Modalidad: Online en vivo/"
   - paragraph: Precio
