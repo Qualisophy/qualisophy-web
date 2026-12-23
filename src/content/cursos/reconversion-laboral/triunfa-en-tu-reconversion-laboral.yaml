@@ -10,7 +10,7 @@ orden: 1
 imagen: ../../../assets/imagenes-cursos/reconversion/triunfa-en-tu-reconversion-laboral.jpeg
 resumen: Prepara tu CV, LinkedIn, portfolio y entrevistas para conseguir tu primer puesto en QA, con mentoría 1 a 1.
 descripcion: "Cambiar de sector no es fácil: muchas personas que saben testear o que vienen de otra área se quedan atascadas en los procesos de selección. El problema no suele ser la falta de capacidad, sino un CV que no destaca, un perfil de LinkedIn invisible para los reclutadores, la falta de un portfolio que demuestre lo que sabes y entrevistas para las que nadie te ha preparado."
-descripcionSeo: "Curso online para dar el salto a QA: CV estratégico, LinkedIn, portfolio y entrevistas con mentoría 1 a 1. Empieza el 15 de enero de 2027."
+descripcionSeo: "Curso online para dar el salto a QA: CV estratégico, LinkedIn, portfolio y entrevistas con mentoría 1 a 1. Empieza el 20 de enero de 2027."
 deQueTrata: "La formación tiene tres partes. Primero, una clase online intensiva de 3 horas en directo, en la que preparas tu CV, tu perfil de LinkedIn y tu portfolio de QA, y aprendes a afrontar las entrevistas. Después, una mentoría 1 a 1 en la que tu mentor revisa tu candidatura contigo. Y, por último, un simulacro de entrevista con feedback personalizado. La mentoría y el simulacro se hacen en la fecha y hora que acuerdes con tu mentor. Sales con tu candidatura lista para optar a tu primer puesto en QA."
 salidasProfesionales:
   intro: "Al terminar tendrás tu candidatura preparada (CV, LinkedIn y portfolio) para optar a los puestos de entrada al sector de la calidad del software:"
@@ -26,7 +26,7 @@ requisitos: Dirigido a personas que ya saben testear y buscan su primer puesto e
 nivel: Principiante
 modalidad: Online
 modalidadEnFicha: true
-inicio: 15 de enero de 2027
+inicio: 20 de enero de 2027
 duracion: 5 horas
 duracionCorta: 5 h
 # Cada línea del horario se muestra en una línea propia en la ficha
@@ -39,7 +39,7 @@ precio:
   destacado: ¿Consigues tu primer contrato en QA en los 6 meses siguientes? Cuéntanoslo y te regalamos una tarjeta de 25 € para celebrarlo.
 temario:
   - titulo: Clase online intensiva (3 h)
-    descripcion: "Una clase en directo el 15 de enero de 2027, de 18:00 a 21:00, en la que preparas todas las piezas de tu candidatura a un puesto de QA."
+    descripcion: "Una clase en directo el 20 de enero de 2027, de 18:00 a 21:00, en la que preparas todas las piezas de tu candidatura a un puesto de QA."
     temas:
       - "Tu punto de partida: análisis de tu perfil y de las competencias de tu experiencia anterior que encajan en QA."
       - "Qué buscan las empresas al contratar perfiles QA junior y qué puesto encaja contigo: QA Tester, QA Junior o Tester funcional."
@@ -74,7 +74,7 @@ faqs:
   - pregunta: ¿Cuánto cuesta?
     respuesta: 100 €. Los antiguos alumnos pagan 80 €.
   - pregunta: ¿Cuándo empieza?
-    respuesta: La clase online es el 15 de enero de 2027, de 18:00 a 21:00. La mentoría 1 a 1 y el simulacro de entrevista se hacen después, en la fecha y hora que acuerdes con tu mentor.
+    respuesta: La clase online es el 20 de enero de 2027, de 18:00 a 21:00. La mentoría 1 a 1 y el simulacro de entrevista se hacen después, en la fecha y hora que acuerdes con tu mentor.
   - pregunta: ¿Cómo consigo la tarjeta regalo de 25 €?
     respuesta: "Si firmas un contrato laboral para un puesto de QA o testing (QA Tester, QA Junior, Tester funcional o similar) en los 6 meses siguientes a la clase online, escríbenos a hello@qualisophy.com en el mes siguiente a la firma con un certificado de la empresa o la primera página del contrato (puedes tapar el salario y los datos que no hagan falta). Es necesario haber asistido a la clase online, a la mentoría 1 a 1 y al simulacro de entrevista. Hay una tarjeta por alumno. Si te apetece, te pediremos permiso para contar tu historia en la web, pero es voluntario: la tarjeta es tuya igualmente."
   - pregunta: ¿A quién va dirigido?
