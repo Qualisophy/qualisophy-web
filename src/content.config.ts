@@ -9,8 +9,9 @@
  * Si falta un campo obligatorio o tiene un valor no válido, `pnpm build` falla e indica el fichero.
  * Las vistas no leen estas colecciones directamente: usan los helpers de `src/lib/cursos.ts` y `src/lib/blog.ts`.
  */
-import { defineCollection, reference, z } from "astro:content";
+import { defineCollection, reference } from "astro:content";
 import { file, glob } from "astro/loaders";
+import { z } from "astro/zod";
 import { CATEGORIAS_BLOG } from "@/lib/blog-categorias";
 
 const textoNoVacio = z.string().trim().min(1);
@@ -75,7 +76,7 @@ const cursos = defineCollection({
       /** Orden dentro de su categoría */
       orden: z.number().int(),
       /** Imagen local (ruta relativa a este fichero) o URL externa */
-      imagen: z.union([image(), z.string().url()]),
+      imagen: z.union([image(), z.url()]),
 
       // --- Textos ---
       /** Resumen corto: tarjetas del catálogo, modal e inscripción */
@@ -162,7 +163,7 @@ const cursos = defineCollection({
     }),
 });
 
-const imagenLocalOUrl = (image: () => z.ZodTypeAny) => z.union([image(), z.string().url()]);
+const imagenLocalOUrl = (image: () => z.ZodTypeAny) => z.union([image(), z.url()]);
 
 const blog = defineCollection({
   loader: glob({ pattern: "*.yaml", base: "src/content/blog" }),

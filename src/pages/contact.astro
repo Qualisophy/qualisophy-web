@@ -1,7 +1,7 @@
 ---
 import Layout from "@/layouts/Layout.astro";
 import { ContactForm } from "@/components/react/contact/ContactForm";
-import { ViewTransitions } from "astro:transitions";
+import { ClientRouter } from "astro:transitions";
 import Breadcrumbs from "@/components/Breadcrumbs.astro";
 ---
 
@@ -9,7 +9,7 @@ import Breadcrumbs from "@/components/Breadcrumbs.astro";
   title="Contacto - Qualisophy"
   description="Ponte en contacto con nosotros para discutir tu proyecto o consultar sobre nuestros servicios."
 >
-  <ViewTransitions />
+  <ClientRouter />
   <div class="mb-6">
     <Breadcrumbs />
   </div>
