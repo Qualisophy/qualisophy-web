@@ -1,11 +1,10 @@
 import { defineConfig } from "astro/config";
-import tailwind from "@astrojs/tailwind";
 import vercel from "@astrojs/vercel";
 import react from "@astrojs/react";
 
 // https://astro.build/config
 export default defineConfig({
-  integrations: [tailwind(), react()],
+  integrations: [react()],
   output: "server",
   adapter: vercel({
     webAnalytics: { enabled: true },
@@ -17,6 +16,11 @@ export default defineConfig({
     },
   },
   vite: {
+    build: {
+      // Mismos navegadores que antes de Astro 7. Por defecto se exige Safari 16.4 y en los
+      // móviles más antiguos no funcionarían los breakpoints (@media (width>=640px)).
+      cssTarget: ["edge88", "firefox78", "chrome87", "safari14"],
+    },
     ssr: {
       noExternal: ["@vercel/analytics", "@vercel/speed-insights"],
     },
